@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O LIPE - Serviços e Produtos</title>
+<style>
+/* ======= ESTILO GERAL ======= */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#fdfdfd;color:#333;}
+a{text-decoration:none;}
+
+/* ======= CABEÇALHO ======= */
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background:#004aad;color:#fff;flex-wrap:wrap;}
+header .logo img{height:60px;}
+header nav ul{list-style:none;display:flex;gap:30px;}
+header nav ul li a{color:#fff;font-weight:bold;transition:.3s;}
+header nav ul li a:hover{color:#ffd700;}
+header .btn-orcamento{background:#ffd700;color:#004aad;padding:10px 20px;border-radius:5px;font-weight:bold;}
+header .btn-orcamento:hover{background:#ffc107;}
+
+/* ======= BANNER ======= */
+.banner{position:relative;text-align:center;color:#fff;margin-bottom:50px;}
+.banner img{width:100%;max-height:400px;object-fit:cover;filter:brightness(70%);}
+.banner-texto{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);}
+.banner-texto h1{font-size:2.5rem;margin-bottom:20px;text-shadow:2px 2px 5px black;}
+.banner-texto a{background:#ffd700;color:#004aad;padding:10px 20px;border-radius:5px;font-weight:bold;}
+
+/* ======= SESSÕES ======= */
+section{padding:40px 50px;}
+section h2{text-align:center;font-size:2rem;margin-bottom:30px;color:#004aad;}
+.servico,.produto{border:1px solid #ccc;padding:20px;border-radius:10px;background:#f9f9f9;margin-bottom:20px;}
+.servico h3,.produto h3{color:#004aad;margin-bottom:10px;}
+.servico ul{list-style:disc inside;}
+.produtos-container{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.produto{text-align:center;width:220px;}
+.produto img{width:150px;height:150px;object-fit:contain;margin-bottom:10px;}
+.produto p{margin-bottom:10px;}
+.btn-add{background:#004aad;color:#fff;padding:8px 15px;border:none;border-radius:5px;cursor:pointer;}
+.btn-add:hover{background:#003080;}
+.btn-whatsapp{display:inline-block;background:#25D366;color:#fff;padding:10px 15px;border-radius:5px;font-weight:bold;}
+
+/* ======= CARRINHO ======= */
+#carrinho{position:fixed;top:80px;right:20px;width:250px;background:#fff;border:1px solid #ccc;border-radius:10px;padding:15px;box-shadow:0 0 10px rgba(0,0,0,0.2);}
+#carrinho h3{text-align:center;margin-bottom:10px;}
+.carrinho-item{display:flex;justify-content:space-between;margin-bottom:5px;}
+.carrinho-total{text-align:right;font-weight:bold;margin-top:10px;}
+.btn-whatsapp-carrinho{display:block;text-align:center;margin-top:10px;background:#25D366;color:#fff;padding:10px;border-radius:5px;}
+
+/* ======= FORM CONTATO ======= */
+form{max-width:500px;margin:auto;display:flex;flex-direction:column;gap:10px;}
+form input,form textarea{padding:10px;border-radius:5px;border:1px solid #ccc;}
+form button{background:#004aad;color:#fff;padding:10px;border:none;border-radius:5px;font-weight:bold;cursor:pointer;}
+form button:hover{background:#003080;}
+
+/* ======= RODAPÉ ======= */
+footer{background:#004aad;color:#fff;padding:20px;text-align:center;margin-top:40px;}
+footer nav ul{list-style:none;display:flex;justify-content:center;gap:20px;margin-top:10px;}
+footer nav ul li a{color:#fff;}
+footer nav ul li a:hover{color:#ffd700;}
+</style>
+</head>
+<body>
+
+<!-- ======= CABEÇALHO ======= -->
+<header>
+  <div class="logo"><img src="images/logo.png" alt="Logo O LIPE"></div>
+  <nav>
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#produtos">Produtos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  <a href="https://wa.me/5516999921350" class="btn-orcamento">Peça seu orçamento</a>
+</header>
+
+<!-- ======= BANNER ======= -->
+<section id="inicio" class="banner">
+  <img src="images/banner.jpg" alt="Banner">
+  <div class="banner-texto">
+    <h1>O LIPE TEM TUDO QUE VOCÊ PRECISA</h1>
+    <a href="https://wa.me/5516999921350">Peça seu orçamento agora</a>
+  </div>
+</section>
+
+<!-- ======= SERVIÇOS ======= -->
+<section id="servicos">
+  <h2>Serviços</h2>
+  <div class="servico">
+    <h3>Eletricista</h3>
+    <ul>
+      <li>Instalações elétricas residenciais e comerciais</li>
+      <li>Troca de disjuntores e fiações</li>
+      <li>Projetos e manutenção preventiva</li>
+      <li>Iluminação LED e automação</li>
+    </ul>
+    <p><b>Valores:</b> consulte orçamento</p>
+    <a href="https://wa.me/5516999921350?text=Quero+um+orçamento+de+eletricista" class="btn-whatsapp">WhatsApp</a>
+  </div>
+  <div class="servico">
+    <h3>Assistência de Celulares</h3>
+    <ul>
+      <li>Troca de tela e bateria</li>
+      <li>Reparo de placa e software</li>
+      <li>Desbloqueio e atualizações</li>
+      <li>Acessórios e manutenção preventiva</li>
+    </ul>
+    <p><b>Valores:</b> consulte orçamento</p>
+    <a href="https://wa.me/5516999921350?text=Quero+um+orçamento+de+celular" class="btn-whatsapp">WhatsApp</a>
+  </div>
+</section>
+
+<!-- ======= PRODUTOS ======= -->
+<section id="produtos">
+  <h2>Produtos</h2>
+  <div class="produtos-container">
+    <div class="produto">
+      <img src="images/lampada.png" alt="Lâmpadas">
+      <h3>Lâmpadas</h3>
+      <p>R$ 10,00</p>
+      <button class="btn-add" onclick="adicionarCarrinho('Lâmpadas',10)">Adicionar</button>
+    </div>
+    <div class="produto">
+      <img src="images/cabos.png" alt="Cabos">
+      <h3>Cabos e Tomadas</h3>
+      <p>R$ 15,00</p>
+      <button class="btn-add" onclick="adicionarCarrinho('Cabos e Tomadas',15)">Adicionar</button>
+    </div>
+    <div class="produto">
+      <img src="images/capinha.png" alt="Capinhas">
+      <h3>Capinhas e Películas</h3>
+      <p>R$ 20,00</p>
+      <button class="btn-add" onclick="adicionarCarrinho('Capinhas e Películas',20)">Adicionar</button>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CARRINHO ======= -->
+<div id="carrinho">
+  <h3>Carrinho</h3>
+  <div id="itens"></div>
+  <div class="carrinho-total">Total: R$ <span id="total">0</span></div>
+  <a href="#" id="whatsappCarrinho" class="btn-whatsapp-carrinho" target="_blank">Enviar pelo WhatsApp</a>
+</div>
+
+<!-- ======= CONTATO ======= -->
+<section id="contato">
+  <h2>Contato</h2>
+  <form>
+    <input type="text" placeholder="Seu nome" required>
+    <input type="email" placeholder="Seu email" required>
+    <textarea placeholder="Sua mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+  <p>WhatsApp: <a href="https://wa.me/5516999921350">Clique aqui</a></p>
+  <p>Email: filipegomes365@gmail.com</p>
+  <p>Redes sociais: Instagram | Facebook | TikTok</p>
+</section>
+
+<!-- ======= RODAPÉ ======= -->
+<footer>
+  <p>&copy; 2025 O LIPE. Todos os direitos reservados.</p>
+  <p>CNPJ: (coloque aqui se tiver)</p>
+</footer>
+
+<script>
+let carrinho=[];
+function adicionarCarrinho(nome,preco){
+  carrinho.push({nome,preco});
+  atualizarCarrinho();
+}
+function atualizarCarrinho(){
+  let itens=document.getElementById('itens');
+  let totalElem=document.getElementById('total');
+  let whatsapp=document.getElementById('whatsappCarrinho');
+  itens.innerHTML='';
+  let total=0;let msg="*Pedido O LIPE:*%0A";
+  carrinho.forEach(item=>{
+    itens.innerHTML+=`<div class='carrinho-item'><span>${item.nome}</span><span>R$${item.preco}</span></div>`;
+    total+=item.preco;
+    msg+=`- ${item.nome} R$${item.preco}%0A`;
+  });
+  totalElem.textContent=total;
+  msg+=`Total: R$${total}`;
+  whatsapp.href=`https://wa.me/5516999921350?text=${msg}`;
+}
+</script>
+</body>
+</html>
